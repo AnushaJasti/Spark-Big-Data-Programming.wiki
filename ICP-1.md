@@ -29,6 +29,8 @@ Here this function is used to return the output.
 
 <img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/1-WordCount.JPG" height="300" width="700"> 
 
+<img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/build.JPG?raw=true" height="300" width="700">
+
 
 ### Input : 
 <img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/1-input.JPG" height="300" width="700"> 
@@ -49,6 +51,8 @@ Here this function is used to return the output.
 
 <img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/2-Secondarysort.JPG" height="300" width="700"> 
 
+<img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/build.JPG?raw=true" height="300" width="700">
+
 ### Input : 
 <img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/2-input.JPG" height="300" width="700"> 
 
@@ -67,6 +71,8 @@ Here this function is used to return the output.
 * This is similar to the first part of this ICP, the only difference is that in the first part we split the data into words, but here the input data is split into individual characters with the flatmap condition as "".
 
 <img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/3-Bonus.JPG" height="300" width="700"> 
+
+<img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/build.JPG?raw=true" height="300" width="700">
 
 ### Input : 
 <img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/3-input.JPG" height="300" width="700"> 
