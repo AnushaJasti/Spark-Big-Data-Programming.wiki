@@ -86,5 +86,5 @@ Here this function is used to return the output.
 
 ***
 ### References : 
-* 
-* 
+* https://spark.apache.org/examples.html
+* https://data-flair.training/blogs/apache-spark-map-vs-flatmap/
