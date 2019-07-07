@@ -24,18 +24,19 @@ Here this function is used to store the outputlist.
 take() - This returns an array of elements.
 
 Here this function is used to return the output.
-* Here an input text file is considered as input, and is further split into words on the " " space.
+* Here an input text file is considered as input and is further split into words on the " " space.
 * One can change the " " to "," if their input words are separated by the character ','.
 
-![](https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/1-WordCount.JPG?raw=true)
+<img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/1-WordCount.JPG" height="300" width="700"> 
+
 
 ### Input : 
-![](https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/1-input.JPG?raw=true)
+<img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/1-input.JPG" height="300" width="700"> 
 
 ### Output : 
-![](https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/1-output1.JPG?raw=true)
+<img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/1-output1.JPG" height="300" width="700"> 
 
-![](https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/1-output3.JPG?raw=true)
+<img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/1-output3.JPG" height="300" width="700"> 
 
 ***
 ### Aim : 
@@ -46,17 +47,17 @@ Here this function is used to return the output.
 * The regular MapReduce is being performed along with the partitioning and sorting of data.
 * We are storing the results in different files where each file contains one pair to the maximum.
 
-![](https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/2-Secondarysort.JPG?raw=true)
+<img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/2-Secondarysort.JPG" height="300" width="700"> 
 
 ### Input : 
-![](https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/2-input.JPG?raw=true)
+<img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/2-input.JPG" height="300" width="700"> 
 
 ### Output : 
-![](https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/2-output1.JPG?raw=true)
+<img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/2-output1.JPG" height="300" width="700"> 
 
-![](https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/2-output2.JPG?raw=true)
+<img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/2-output2.JPG" height="300" width="700"> 
 
-![](https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/2-output3.JPG?raw=true)
+<img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/2-output3.JPG" height="300" width="700"> 
 
 ***
 ### Aim : 
@@ -65,17 +66,17 @@ Here this function is used to return the output.
 ### Procedure : 
 * This is similar to the first part of this ICP, the only difference is that in the first part we split the data into words, but here the input data is split into individual characters with the flatmap condition as "".
 
-![](https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/3-Bonus.JPG?raw=true)
+<img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/3-Bonus.JPG" height="300" width="700"> 
 
 ### Input : 
-![](https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/3-input.JPG?raw=true)
+<img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/3-input.JPG" height="300" width="700"> 
 
 ### Output : 
-![](https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/3-output1.JPG?raw=true)
+<img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/3-output1.JPG" height="300" width="700"> 
 
-![](https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/3-output4.JPG?raw=true)
+<img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/3-output4.JPG" height="300" width="700"> 
 
-![](https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/3-output2.JPG?raw=true)
+<img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/3-output2.JPG" height="300" width="700"> 
 
 ***
 ### References : 
