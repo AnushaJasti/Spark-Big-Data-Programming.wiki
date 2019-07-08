@@ -8,22 +8,14 @@ Class ID : 10
 ### Procedure : 
 * The transformations we used for this program are
 
-flatmap() - This is a one to many transformation.
+flatmap() - This is a one to many transformation. This will convert the line into words in our program. Now each word is treated as an individual element.
 
-This will convert the line into words in our program. Now each word is treated as an individual element.
-
-map() - This is a one to one transformation
-
-This function is performed according to the condition. In this, we used the function to count the number of times the word is repeated. 
+map() - This is a one to one transformation. This function is performed according to the condition. In this, we used the function to count the number of times the word is repeated. 
 * The two actions we used for this program are 
 
-foreach() - This is an action which does not return any value, and is being applied on all the elements.
+foreach() - This is an action which does not return any value, and is being applied on all the elements. Here this function is used to store the outputlist.
 
-Here this function is used to store the outputlist.
-
-take() - This returns an array of elements.
-
-Here this function is used to return the output.
+take() - This returns an array of elements. Here this function is used to return the output.
 * Here an input text file is considered as input and is further split into words on the " " space.
 * One can change the " " to "," if their input words are separated by the character ','.
 
