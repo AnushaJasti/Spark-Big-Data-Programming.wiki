@@ -35,6 +35,8 @@ Here this function is used to return the output.
 ### Input : 
 <img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/1-input.JPG" height="300" width="700"> 
 
+<img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/1-Diagram.JPG" height="300" width="700">
+
 ### Output : 
 <img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP1/Documentation/1-output1.JPG" height="300" width="700"> 
 
