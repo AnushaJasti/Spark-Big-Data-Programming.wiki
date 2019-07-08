@@ -9,7 +9,7 @@ Class ID : 10
 * This algorithm is performed using the mapreduce algorithm.
 * The given input array is divided into two sub-arrays and merged after sorting is done.
 * We use two functions to perform this, mainly merge() and mergesort(). 
-* Splitting of the array is done based on the middle value of the array, which is basically the mergesort() method.
+* Splitting of the array is done based on the middle value of the array, and then sorted later on, which is basically the mergesort() method.
 * The merge() method is used to combine all the split up arrays.
 * Here, a single array is considered as an input. This input array is then parellelised, followed by the defined functions.
 * Initially, a midpoint is found by dividing the first and last index numbers by 2. The mergesort() function is called for each of the sub-array obtained. Then the split arrays are created and sorted. The element which is the least than the other element will be inserted into the merged array using the merge() function.
