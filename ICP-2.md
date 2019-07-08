@@ -50,11 +50,14 @@ Class ID : 10
 3. Write a program to perform Depth First Search Algorithm.
 
 ### Procedure : 
-* 
-<img src="" height="300" width="700">
+* We define a function DFS is defined with several parameters - starting vertex as well as the entire graph.
+* DFS0 is defined with elements of each list as well a visited list containing the vertices that are already visited.
+* Result varies depending upon the starting vertex. For this program I gave the vertex '2' as starting vertex.
+
+<img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP2/Documentation/3-code.JPG?raw=true" height="300" width="700">
 
 ### Output :
-<img src="" height="350" width="400"> 
+<img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP2/Documentation/3-output.JPG?raw=true" height="350" width="400"> 
 
 ***
 ### References : 
