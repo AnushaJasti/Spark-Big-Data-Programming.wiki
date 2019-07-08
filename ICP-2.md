@@ -22,7 +22,7 @@ Class ID : 10
 
 <img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP2/Documentation/1-code4.JPG" height="300" width="700">
 
-<img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP2/Documentation/build.JPG" height="300" width="700">
+<img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP2/Documentation/build.JPG?raw=true" height="300" width="700">
 
 ### Output : 
 <img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP2/Documentation/1-output.JPG" height="300" width="700">
@@ -56,9 +56,12 @@ Class ID : 10
 
 <img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP2/Documentation/3-code.JPG?raw=true" height="300" width="700">
 
+<img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP2/Documentation/build.JPG?raw=true" height="300" width="700">
+
 ### Output :
-<img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP2/Documentation/3-output.JPG?raw=true" height="350" width="400"> 
+<img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP2/Documentation/3-output.JPG?raw=true" height="350" width="700"> 
 
 ***
 ### References : 
-* 
+* https://codereview.stackexchange.com/questions/29699/bfs-and-dfs-in-scala
+* https://stackoverflow.com/questions/5471234/how-to-implement-a-dfs-with-immutable-data-types
