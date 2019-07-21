@@ -3,7 +3,9 @@ Name : Anusha Jasti
 Class ID : 10
 
 ### Procedure : 
-1. Import the dataset as a csv file and create data frames directly on import ,then create graph out of the data frame created
+1. Import the dataset
+
+Import the dataset as a csv file and create data frames directly on import ,then create graph out of the data frame created
 
 <h4>Input : </h4>
 <img src="" height="300" width="700">
