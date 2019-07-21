@@ -11,6 +11,11 @@ Class ID : 10
 <h4>Output :</h4>
 <img src="" height="300" width="700">
 
+
+
+
+
+
 2. Concatenate chunks into list & convert to DataFrame
 
 <h4>Input :</h4>
