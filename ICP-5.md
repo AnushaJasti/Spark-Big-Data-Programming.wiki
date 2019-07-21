@@ -131,5 +131,5 @@ The graphs that are generated for both the vertices and the edges are to be stor
 
 ***
 ### References : 
-* 
+* https://docs.databricks.com/spark/latest/graph-analysis/graphframes/user-guide-scala.html#motif-finding
 * 
