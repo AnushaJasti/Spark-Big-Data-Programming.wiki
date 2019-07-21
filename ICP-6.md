@@ -15,6 +15,8 @@ Class ID : 10
 
 2. Triangle Count 
 
+The trianglecount function computes the number of triangles passing through each vertex.
+
 <h4>Input : </h4>
 <img src="" height="300" width="700">
 
@@ -35,6 +37,8 @@ Class ID : 10
 
 4. Apply Page Rank algorithm on the dataset
 
+PageRank works by counting the number and quality of links to a page to determine a rough estimate of how important is the website.
+
 <h4>Input : </h4>
 <img src="" height="300" width="700">
 
@@ -44,6 +48,8 @@ Class ID : 10
 
 
 5. Save graphs generated to a file
+
+The graphs that are generated for both the vertices and the edges are to be stored in a seperate vertices and edges folder.
 
 <h4>Input : </h4>
 <img src="" height="300" width="700">
@@ -67,6 +73,8 @@ Class ID : 10
 
 2. Apply BFS algorithm
 
+This algorithm finds the shortest path from one vertex to another vertex.
+
 <h4>Input : </h4>
 <img src="" height="300" width="700">
 
@@ -77,5 +85,5 @@ Class ID : 10
 ***
 ### References : 
 * https://spark.apache.org/docs/latest/graphx-programming-guide.html
-* https://databricks.com/blog/2016/03/03/introducing-graphframes.html
+* https://docs.databricks.com/spark/latest/graph-analysis/graphframes/user-guide-scala.html
 
