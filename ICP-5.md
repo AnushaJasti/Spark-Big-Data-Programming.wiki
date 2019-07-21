@@ -11,6 +11,7 @@ Class ID : 10
 <h4>Output : </h4>
 <img src="" height="300" width="700">
 
+
 2. Triangle Count 
 
 <h4>Input : </h4>
@@ -18,6 +19,7 @@ Class ID : 10
 
 <h4>Output : </h4>
 <img src="" height="300" width="700">
+
 
 3. Find Shortest Paths w.r.t. Landmarks
 
@@ -27,6 +29,7 @@ Class ID : 10
 <h4>Output : </h4>
 <img src="" height="300" width="700">
 
+
 4. Apply Page Rank algorithm on the dataset
 
 <h4>Input : </h4>
@@ -34,6 +37,7 @@ Class ID : 10
 
 <h4>Output : </h4>
 <img src="" height="300" width="700">
+
 
 5. Save graphs generated to a file
 
@@ -54,6 +58,7 @@ Class ID : 10
 
 <h4>Output : </h4>
 <img src="" height="300" width="700">
+
 
 2. Apply BFS algorithm
 
