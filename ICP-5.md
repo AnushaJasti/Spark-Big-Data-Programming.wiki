@@ -22,6 +22,7 @@ I performed concatenation of two columns named 'lat','lan' from the Stations dat
 3. Remove duplicates
 
 The 'distinct' command is used to check for any duplicate values in the dataframes.
+
 <h4>Input :</h4>
 <img src="" height="300" width="700">
 
@@ -78,6 +79,9 @@ The 'distinct' command is used to check for any duplicate values in the datafram
 <img src="" height="300" width="700">
 
 11. Apply the motif findings
+
+The motif findings is nothing but finding the sub-graphs which can be traversed in either ways. Here, the pattern which is considered is 'a to b' and 'b to a'.
+
 <h4>Input :</h4>
 <img src="" height="300" width="700">
 
@@ -95,13 +99,19 @@ The 'distinct' command is used to check for any duplicate values in the datafram
 <img src="" height="300" width="700">
 
 2. What are the most common destinations in the dataset from location to location
+
+This is being done using the groupby function and set the limit to 10 inorder to display the top 10 common destinations.
+
 <h4>Input :</h4>
 <img src="" height="300" width="700">
 
 <h4>Output :</h4>
 <img src="" height="300" width="700">
 
-3. What is the station with the highest ratio of in degrees but fewest out degrees. As in, what station acts as almost a pure trip sink. A station where trips end at but rarely start from
+3. What is the station with the highest ratio of in degrees but fewest out degrees. As in, what station acts as almost a pure trip sink. A station where trips end at but rarely start from.
+
+This is being implemented using the join operation.
+
 <h4>Input :</h4>
 <img src="" height="300" width="700">
 
@@ -109,6 +119,9 @@ The 'distinct' command is used to check for any duplicate values in the datafram
 <img src="" height="300" width="700">
 
 4. Save graphs generated to a file
+
+The graphs that are generated for both the vertices and the edges are to be stored in a seperate vertices and edges folder.
+
 <h4>Input :</h4>
 <img src="" height="300" width="700">
 
