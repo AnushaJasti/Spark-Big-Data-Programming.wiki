@@ -10,8 +10,6 @@ Import the dataset as a csv file and create data frames directly on import, then
 <h4>Input :</h4>
 <img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP5/Documentation/import.PNG?raw=true" height="300" width="700">
 
-<h4>Output :</h4>
-<img src="" height="300" width="700">
 
 2. Concatenate chunks into list & convert to DataFrame
 
