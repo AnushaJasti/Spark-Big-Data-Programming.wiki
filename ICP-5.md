@@ -26,6 +26,7 @@ I performed concatenation of two columns named 'lat','lan' from the Stations dat
 The 'distinct' command is used to check for any duplicate values in the dataframes.
 
 <h4>Input :</h4>
+
 ![](https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP5/Documentation/distinct.PNG?raw=true)
 
 <h4>Output :</h4>
@@ -43,6 +44,7 @@ The 'distinct' command is used to check for any duplicate values in the datafram
 
 5. Show some vertices
 <h4>Input :</h4>
+
 ![](https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP5/Documentation/vertices,edges.PNG?raw=true)
 
 <h4>Output :</h4>
@@ -50,6 +52,7 @@ The 'distinct' command is used to check for any duplicate values in the datafram
 
 6. Show some edges
 <h4>Input :</h4>
+
 ![](https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP5/Documentation/vertices,edges.PNG?raw=true)
 
 <h4>Output :</h4>
@@ -57,6 +60,7 @@ The 'distinct' command is used to check for any duplicate values in the datafram
 
 7. Vertex in-Degree
 <h4>Input :</h4>
+
 ![](https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP5/Documentation/indegree.PNG?raw=true)
 
 <h4>Output :</h4>
@@ -74,6 +78,7 @@ The 'distinct' command is used to check for any duplicate values in the datafram
 The motif findings is nothing but finding the sub-graphs which can be traversed in either ways. Here, the pattern which is considered is 'a to b' and 'b to a'.
 
 <h4>Input :</h4>
+
 ![](https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP5/Documentation/motifs.PNG?raw=true)
 
 <h4>Output :</h4>
@@ -114,9 +119,11 @@ This is being implemented using the join operation.
 The graphs that are generated for both the vertices and the edges are to be stored in a seperate vertices and edges folder.
 
 <h4>Input :</h4>
+
 ![](https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP5/Documentation/save.PNG?raw=true)
 
 <h4>Output :</h4>
+
 ![](https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP5/Documentation/save-output2.PNG?raw=true)
 
 
