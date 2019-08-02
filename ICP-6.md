@@ -17,6 +17,10 @@ Edges output is as follows
 
 <img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP6/Documentation/edges-output.PNG?raw=true" height="300" width="700">
 
+Vertices output is as follows 
+
+<img src="https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP6/Documentation/vertices-output.PNG?raw=true" height="300" width="700">
+
 2. Triangle Count 
 
 The trianglecount function computes the number of triangles passing through each vertex.
