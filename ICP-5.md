@@ -15,6 +15,7 @@ Import the dataset as a csv file and create data frames directly on import, then
 
 I performed concatenation of two columns named 'lat','lan' from the Stations dataframe.
 <h4>Input :</h4>
+
 ![](https://github.com/AnushaJasti/Spark-Big-Data-Programming/blob/master/ICP5/Documentation/concat.PNG?raw=true)
 
 <h4>Output :</h4>
